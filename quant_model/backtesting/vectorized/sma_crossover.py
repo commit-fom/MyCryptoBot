@@ -4,7 +4,7 @@ from quant_model.strategies import SMACrossoverBase
 from quant_model.backtesting.vectorized.base import VectorizedBacktester
 
 
-class SMAVectBacktester(SMACrossoverBase, VectorizedBacktester):
+class SMACrossoverVectBacktester(SMACrossoverBase, VectorizedBacktester):
     """ Class for the vectorized backtesting of SMA-based trading strategies.
     """
 
