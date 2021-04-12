@@ -6,6 +6,7 @@ ENV PYTHONDONTWRITEBYTECODE 1
 ENV PYTHONUNBUFFERED 1
 
 ENV DIRECTORY quant_model
+ENV APP_NAME crypto-bot-model
 
 # Install and setup poetry
 RUN pip install -U pip \
@@ -29,5 +30,6 @@ COPY ./shared/ ./shared/
 RUN useradd -m myuser
 USER myuser
 
-# run entrypoint.sh
+ENV PYTHONPATH="${PYTHONPATH}:/usr/src/app/"
+
 CMD bash /usr/src/app/$DIRECTORY/entrypoint.sh
