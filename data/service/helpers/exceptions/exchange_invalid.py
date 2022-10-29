@@ -2,8 +2,8 @@ class ExchangeInvalid(Exception):
     def __init__(self, *args):
         if not args:
             self.message = f"Exchange is not valid."
-
-        self.message = f"{args[0]} is not a valid exchange."
+        else:
+            self.message = f"{args[0]} is not a valid exchange."
 
     def __str__(self):
         return f"{self.message}"

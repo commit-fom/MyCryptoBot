@@ -1,7 +1,7 @@
 class ExchangeRequired(Exception):
     def __init__(self, *args):
 
-        self.message = "Parameter 'exchange' is required."
+        self.message = "An exchange must be included in the request."
 
     def __str__(self):
         return f"{self.message}"
