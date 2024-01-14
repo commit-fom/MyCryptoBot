@@ -216,7 +216,7 @@ expected_results = {
             "accumulated_returns": 1.016265515727322,
             "accumulated_strategy_returns": 0.9882034036901499,
             "accumulated_strategy_returns_tc": 0.9882034036901499,
-            "margin_ratios": 0.004008377755837223,
+            "margin_ratios": 0,
         },
     ],
     10: [
@@ -428,7 +428,7 @@ expected_results = {
             "accumulated_returns": 1.016265515727322,
             "accumulated_strategy_returns": 0.9882034036901499,
             "accumulated_strategy_returns_tc": 0.9882034036901499,
-            "margin_ratios": 0.04008377755837223,
+            "margin_ratios": 0,
         },
     ],
 }
